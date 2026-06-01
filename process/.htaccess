@@ -1,0 +1,5 @@
+# Allow access for form processing
+<Files "*.php">
+    Order Allow,Deny
+    Allow from all
+</Files>
